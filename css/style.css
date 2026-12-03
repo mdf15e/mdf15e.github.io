@@ -154,6 +154,11 @@
     color: inherit;
 }
 
+.previous-research {
+    font-size: 0.85em;
+    color: color-mix(in srgb, black 65%, white);
+}
+
 .profile {
     display: grid;
     grid-template-columns: max-content minmax(0, 1fr);
